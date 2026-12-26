@@ -30,17 +30,12 @@ Sometimes it works. Sometimes it breaks. Either way, we learn something. 😭
 - Exploring practical AI-powered solutions.
 - Learning, breaking, fixing and building again.
 
-### 📊 GitHub Stats
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight)
-
----
 
 ### 🌐 Let's Connect
 
-[LinkedIn](YOUR_LINKEDIN_URL) • [Instagram](YOUR_INSTAGRAM_URL)
+[LinkedIn](https://www.linkedin.com/in/kieran-joseph-mathew-6797651a0/)
+[Instagram](https://www.instagram.com/kieran__mathew?dmpr=NDVpZGwzcWY5aHZt)
 
 ---
 
